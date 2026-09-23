@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "693f6f86625a4a6d3697bbc6",
+  "owner": "kayuvao",
+  "repo": "page-19be0f268868954f91ed0fa7",
+  "title": "泡泡瑪特(POPMART)",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "19be0f268868954f91ed0fa7",
+      "a": "泡泡瑪特(POPMART)",
+      "b": "稳定全球clash加速器",
+      "entity": "泡泡瑪特(POPMART)",
+      "brand": "泡泡瑪特(POPMART)",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "f82fc7afc5cc49c3b32c2142ee0e2ba3cfb1625df8b3420117f9cf81bb706b02",
+      "content": {
+        "primary_entity": "泡泡瑪特(POPMART)",
+        "keyword1": "泡泡瑪特(POPMART)",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备选客户端：桌面端、移动端与路由器可分别接入，导入订阅链接即可使用。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量与流量需求选定套餐，导入订阅后即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻接入",
+          "AI_DESCRIPTION": "，泡泡瑪特用户群体对全球节点访问需求较高，Clash 订阅可覆盖 Windows、macOS、Android、iOS 等常见客户端，按设备选择导入方式。套餐方面，基础版 ¥15/月提供 100GB 流量，适合 3 台设备日常流媒体；旗舰版 ¥35/月提供 300GB 流量与 IPLC 专线，适合 5 台设备与游戏加速；团队版 ¥85/月提供 1000GB 流量与 VIP 专属节点，适合 20 台设备同时在线。按年付分别只需 ¥150/年、¥350/年、¥850/年，长期使用更划算。",
+          "AI_FEATURES_INTRO": "从套餐选择、设备需求与订阅周期三个角度快速了解使用方式。",
+          "AI_FEATURES_TITLE": "套餐与设备选择要点",
+          "AI_FEATURE_TEXT_1": "基础版 ¥15/月适合 3 台设备与 100GB 流量，旗舰版 ¥35/月适合 5 台设备与 300GB 流量，团队版 ¥85/月适合 20 台设备与 1000GB 流量，按人数与用量对号入座。",
+          "AI_FEATURE_TEXT_2": "桌面端、手机与路由器可分别配置 Clash 客户端，按设备文档导入订阅链接，同一账号下的设备数量以套餐标注为准。",
+          "AI_FEATURE_TEXT_3": "月付灵活，年付更省；基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，订阅周期越长单月成本越低，适合长期稳定的全球访问。",
+          "AI_FEATURE_TITLE_1": "套餐分级清晰",
+          "AI_FEATURE_TITLE_2": "多端订阅配置",
+          "AI_FEATURE_TITLE_3": "周期灵活可选",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到客户端接入的完整流程，按设备文档操作即可。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "泡泡瑪特(POPMART)用户可借助稳定全球 Clash 加速器，在常见客户端上导入订阅，按设备与流量选择合适套餐。基础版、旗舰版与团队版分别覆盖 3 台、5 台与 20 台设备，满足日常流媒体、游戏加速与团队协作等不同场景。",
+          "AI_HERO_SUBTITLE": "全球节点，多端接入",
+          "AI_HIGHLIGHT_1": "基础版 100GB 流量，支持 3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线，游戏加速优化",
+          "AI_HIGHLIGHT_3": "团队版 1000GB 流量，20 台设备在线",
+          "AI_PLANS_INTRO": "基础版、旗舰版与团队版按流量与设备数量区分，可按需对比月付与年付价格。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "比较基础版、旗舰版与团队版的流量、设备数量与价格，确定适合自己使用场景的套餐。",
+          "AI_STEP_TEXT_2": "查看设备系统与客户端适配要求，确认桌面端或移动端使用的 Clash 客户端版本。",
+          "AI_STEP_TEXT_3": "在对应客户端中导入订阅链接，依据客户端文档完成配置后即可访问全球节点。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "全球节点轻松接入",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版有什么主要区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB、支持 3 台设备，使用普通线路节点；旗舰版每月 300GB、支持 5 台设备，含 IPLC 专线游戏加速优化和全节点原生流媒体解锁。",
+          "AI_FAQ_QUESTION_2": "团队版适合什么使用场景？",
+          "AI_FAQ_ANSWER_2": "团队版每月 1000GB、支持 20 台设备同时在线，提供 VIP 专属高带宽节点，并支持企业定制路由和专属客户经理服务，适合多设备、高流量的团队。",
+          "AI_FAQ_QUESTION_3": "年付和月付如何选择？",
+          "AI_FAQ_ANSWER_3": "月付灵活，适合短期试用；年付更省，基础版 ¥150/年、旗舰版 ¥350/年、团队版 ¥850/年，长期使用可优先考虑年付方案。",
+          "AI_FAQ_QUESTION_4": "一个账号能同时在几台设备上使用？",
+          "AI_FAQ_ANSWER_4": "基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。同一账号超出同时在线数量时，需要升级档位或断开其他设备。",
+          "AI_FAQ_QUESTION_5": "导入订阅后连不上节点怎么办？",
+          "AI_FAQ_ANSWER_5": "先确认订阅信息已完整导入且未过期，再检查设备网络是否正常。若仍无法连接，可切换节点或在对应客户端文档中核对配置参数。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "xn--yfrw1gp6imj9bggi.com",
+    "host": "xn--yfrw1gp6imj9bggi.com"
+  },
+  "file_hashes": {
+    "index.html": "73fca178e09aae0fc351cd7dc39843d8596fc3c3bc26b0c2eec862588a651c89",
+    "sitemap.xml": "24b2296e454b4fdc80601722841e65142246aeeabf52e068606d8a8d5076a706",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "f74e24a6bb03281a890fc102cabd28c9cc35d48a6d118e6d881475ed5d5b38f1",
+    "robots.txt": "54f4623ed5837372e369dbdf19c6a340c353fb535b7f280d8bbb25e08baf1790",
+    "88e09c1a10f6aac257ccae8fa4c16987.txt": "e6736fc8fdfde7673af403904093cfbeec0407f86061a80ff4f0712d06dba156"
+  },
+  "revision": "4be9630221f5de96a34a908c9bb45b42ac6c140293c1d5870f5c5151deaa7d5e"
+}
